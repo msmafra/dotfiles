@@ -1,8 +1,0 @@
-# For UWSM ~/.config/uwsm/env-hyprland
-export FILEMANAGER="nautilus"
-# Cursor
-export HYPRCURSOR_THEME=Bibata-Modern-Classic
-export HYPRCURSOR_SIZE=48
-# Aquamarine
-export AQ_DRM_DEVICES="/dev/dri/card1:/dev/dri/card0"
-
